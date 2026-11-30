@@ -1,0 +1,74 @@
+{
+  "origin": "https://railwaystationnearme.pages.dev",
+  "siteName": "Railway Stations Near Me",
+  "slug": "railway-station-travel-and-facility-guide",
+  "categoryLabel": "railway station",
+  "kicker": "Indian Railways passenger planning",
+  "title": "Finding a Railway Station Near You: Train Status, Platforms, Facilities and Safety",
+  "description": "Plan a railway station visit with checks for train status, platform information, station entrances, passenger facilities and official travel updates.",
+  "intro": "A station map pin can help you find an entrance, but train schedules, platforms and station facilities can change. Use official Indian Railways services for live train information and confirm the correct station and entry point before travelling.",
+  "guideCardTitle": "Railway station guide: train status, platforms and facilities",
+  "guideCardDescription": "Use official railway information and prepare for a safe, timely station visit.",
+  "sections": [
+    {
+      "heading": "Confirm the station and train information",
+      "body": "Some cities have multiple stations or terminals with similar names. Check the station code and exact departure or arrival station on your ticket. Use official enquiry services for train status, platform information and schedule changes; a directory page cannot guarantee a train is running on time.",
+      "points": [
+        "Match the station name and code with your ticket.",
+        "Check train status and schedule changes through official railway services.",
+        "Allow time for station entry, security and walking to the platform.",
+        "Confirm the correct entrance for your train or terminal."
+      ]
+    },
+    {
+      "heading": "Find passenger facilities and accessibility",
+      "body": "Facilities vary by station and may include waiting rooms, toilets, drinking water, lifts, ramps, cloakrooms, food stalls and parking. Check station-specific information where available and ask railway staff about accessibility or assistance. Do not assume every facility is open at all times.",
+      "points": [
+        "Check for toilets, drinking water and waiting areas.",
+        "Ask about lifts, ramps or assistance if needed.",
+        "Confirm cloakroom or luggage facility rules before relying on them.",
+        "Use official parking and vehicle drop-off areas."
+      ]
+    },
+    {
+      "heading": "Use safe boarding and protect belongings",
+      "body": "Follow platform announcements and posted instructions, stand behind safety lines and do not cross tracks. Keep luggage and valuables secure in crowded areas. For a missed connection or station issue, approach an official railway help desk or authorised staff rather than an unverified tout.",
+      "points": [
+        "Use foot overbridges or designated crossings between platforms.",
+        "Do not board or alight from a moving train.",
+        "Keep baggage close and avoid displaying valuables.",
+        "Use official railway help channels for assistance or complaints."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I check live train status in India?",
+      "a": "Use official Indian Railways enquiry services for current train running information and schedule changes. A station directory does not provide a live status guarantee."
+    },
+    {
+      "q": "How do I confirm the correct railway station?",
+      "a": "Check the station name and code printed on your ticket. Some cities have multiple stations, so verify the departure or arrival point before travelling."
+    },
+    {
+      "q": "Are platform numbers fixed in advance?",
+      "a": "Platform assignments can change. Check station displays and official announcements close to departure and follow railway staff instructions."
+    },
+    {
+      "q": "Where can I find railway station assistance?",
+      "a": "Use the official railway help desk, authorised station staff or official enquiry channel. Avoid unauthorised agents around station entrances."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Indian Railways",
+      "url": "https://indianrailways.gov.in/",
+      "note": "Official railway information."
+    },
+    {
+      "label": "National Train Enquiry System",
+      "url": "https://enquiry.indianrail.gov.in/",
+      "note": "Official train running and enquiry information."
+    }
+  ]
+}
