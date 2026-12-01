@@ -70,5 +70,71 @@
       "url": "https://enquiry.indianrail.gov.in/",
       "note": "Official train running and enquiry information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "railway-station-facilities-and-passenger-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "railway station",
+      "title": "Railway Station Facilities and Passenger Checklist: Before You Travel",
+      "description": "A practical guide to checking station access, platforms, passenger facilities, train information and safer onward connections before travelling.",
+      "intro": "A railway station map helps you locate an entrance, but it does not confirm a train's platform, delay, gate or live facility status. Use the station directory for orientation, then verify journey information through official railway channels before departure.",
+      "sections": [
+        {
+          "heading": "Confirm the station and the right entrance",
+          "body": "Large stations may have multiple entrances, circulating areas and approach roads. Check the full station name and city, especially when nearby stations have similar names. Review the route to the entrance you intend to use and allow extra time for traffic, security and walking between the entrance and your platform.",
+          "points": [
+            "Match the station name and city with your ticket or journey details.",
+            "Check the entrance and road approach rather than using straight-line distance.",
+            "Allow time for station access, security checks and platform changes."
+          ]
+        },
+        {
+          "heading": "Verify train and platform information separately",
+          "body": "A directory map is not a train-running or platform-status service. Departure times, platforms, cancellations and coach positions can change. Check the official railway enquiry source close to departure and follow display boards and announcements at the station. Do not rely on an old screenshot or third-party listing for a time-critical decision.",
+          "points": [
+            "Recheck train status shortly before leaving for the station.",
+            "Use official station boards and announcements for platform updates.",
+            "Keep your ticket and train number available when asking for help."
+          ]
+        },
+        {
+          "heading": "Plan facilities and onward transport",
+          "body": "Passenger needs vary: lifts, ramps, toilets, waiting rooms, parking, ticket counters and food options may be located in different parts of a station. A map pin does not prove a facility is open or accessible. Confirm the facility with railway staff when it matters, and plan a safe onward connection from the correct exit.",
+          "points": [
+            "Check the location and current availability of any essential facility.",
+            "Ask station staff about accessibility routes or assistance when needed.",
+            "Agree a pickup point using a named entrance or landmark."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does a station map show live platform numbers?",
+          "a": "Not necessarily. Platform assignments can change; confirm them using official railway displays, announcements or enquiry services close to departure."
+        },
+        {
+          "q": "How early should I reach a railway station?",
+          "a": "Allow enough time for your station's size, traffic, security and walking distance. For a specific journey, follow the railway or carrier guidance and arrive earlier when unfamiliar with the station."
+        },
+        {
+          "q": "Can I rely on map listings for station facilities?",
+          "a": "Use map listings for orientation only. Confirm opening, location and accessibility of important facilities with the station or railway staff."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Indian Railways",
+          "url": "https://indianrailways.gov.in/",
+          "note": "Official railway information and passenger resources."
+        },
+        {
+          "label": "National Train Enquiry System",
+          "url": "https://enquiry.indianrail.gov.in/",
+          "note": "Check train-running information through official railway channels."
+        }
+      ]
+    }
   ]
 }
